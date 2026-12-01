@@ -1,5 +1,7 @@
 # pydantic-ai-kosa8
 
+**[kosa8](https://kosa8.com): Zero Trust cybersecurity infrastructure for AI agents.** Every agent sealed in its own microVM. Every action verified and recorded.
+
 Run a [Pydantic AI](https://ai.pydantic.dev) agent's commands and file edits in a [kosa8 Cloud](https://kosa8.com) microVM sandbox instead of on your machine.
 
 `Kosa8Sandbox` is a capability that supplies the run's workspace. Compose it with capabilities that use a workspace, such as `Coder`, `Shell` and `FileSystem` from [Pydantic AI Harness](https://ai.pydantic.dev/harness/), or your own tools through `ctx.workspace`.
