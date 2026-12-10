@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.1 - 2026-12-09
+
+- README: Zero Trust tagline; Starter is free, no card, and the pricing page lists what it includes. Tests: an Agent run where Harness Shell and FileSystem tools use the kosa8 workspace. No library code changes.
+
 ## 0.1.0
 
 - First version: `Kosa8Sandbox` capability and `Kosa8WorkspaceBackend` (`SupportsCommands`; file operations derived by Pydantic AI's `Workspace`), passing `WorkspaceBackendSuite` against a fake kosa8 API and live against kosa8 Cloud (38 passed, 2 skipped).
