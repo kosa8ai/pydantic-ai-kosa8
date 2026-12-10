@@ -12,7 +12,7 @@ Run a [Pydantic AI](https://ai.pydantic.dev) agent's commands and file edits in 
 pip install pydantic-ai-kosa8
 ```
 
-Set `KOSA8_API_KEY` to a kosa8 Cloud API key (create one at [app.kosa8.com](https://app.kosa8.com)). The Starter plan is free with no card and includes $10 of one-time kosa8 Cloud usage; paid plans start at $29 a month ([pricing](https://kosa8.com/pricing/)).
+Set `KOSA8_API_KEY` to a kosa8 Cloud API key (create one at [app.kosa8.com](https://app.kosa8.com)). The Starter plan is free with no card; [pricing](https://kosa8.com/pricing/) lists what it includes. Paid plans start at $29 a month.
 
 ## Quick start
 
