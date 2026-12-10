@@ -18,7 +18,7 @@ from ._kosa8 import (
     Kosa8TimeoutError,
 )
 
-__version__ = '0.1.1'
+__version__ = '0.1.2'
 
 __all__ = [
     'AsyncKosa8Client',

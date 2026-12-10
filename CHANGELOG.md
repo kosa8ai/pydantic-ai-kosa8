@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.2 - 2026-12-09
+
+- README: kosa8 Cloud needs a paid plan; the README links the pricing page and no longer mentions a free Starter plan or an allowance. No code changes.
+
 ## 0.1.1 - 2026-12-09
 
 - README: Zero Trust tagline; Starter is free, no card, and the pricing page lists what it includes. Tests: an Agent run where Harness Shell and FileSystem tools use the kosa8 workspace. No library code changes.
